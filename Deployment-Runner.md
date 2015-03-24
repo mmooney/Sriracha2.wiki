@@ -9,13 +9,13 @@ The deployment runner is a console application and will stream status messages b
 sriracha.run.exe --taskBinary [AssemblyPath] --taskName [TaskName] --configFile [ConfigFilePath] --pause [true/false] --outputFormat [text/json] --workingDirectory [WorkingDirectory]
 
 | Parameter_Definition | Description |
-|----------------------|-------------|
-| --taskBinary or -t | Required: The location of the assembly that contains the deployment task.  If the DLL is not found in the current working directory or specified path, it will look in the same directory as the deployment runner exe |
-| --taskName or -n | Required: The name of the deployment task type to execute.  If a fully qualified type name with namespace is provided, that type will be used.  If no namespace is provided in the type, the assembly will be searched for any type matching that name; If no types or multiple types with that name are are found, and error will be returned |
+|---------------------------------|------------------------------|
+| --taskBinary or -t | Required: The location of the assembly that contains the deployment task.  If the DLL is not found in the current working directory or specified path, it will look in the same directory as the deployment runner exe 
+| --taskName or -n | Required: The name of the deployment task type to execute.  If a fully qualified type name with namespace is provided, that type will be used.  If no namespace is provided in the type, the assembly will be searched for any type matching that name; If no types or multiple types with that name are are found, and error will be returned 
 | --configFile or -c | Optional: The path the JSON configuration file to be provided to the task. The specific content of the file depends on the task.  Note: Most tasks require a configuration file. |
-| --pause or -p | Optional: Whether to pause at the end of the deployment task and prompt for the user to continue before exiting.  Default is false. | 
-| --outputPath or -o | Optional: The format to be returned to the console, either "text" or "json".  Default is "text" |
-| --workingDirectory or -w |  Optional: The working directory use to execute the deployment task.  Default is the current environmental working directory. |
+| --pause or -p | Optional: Whether to pause at the end of the deployment task and prompt for the user to continue before exiting.  Default is false. 
+| --outputPath or -o | Optional: The format to be returned to the console, either "text" or "json".  Default is "text" 
+| --workingDirectory or -w |  Optional: The working directory use to execute the deployment task.  Default is the current environmental working directory. 
 
 ## JSON Response Format
 
