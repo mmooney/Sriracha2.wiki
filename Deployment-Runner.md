@@ -6,6 +6,6 @@ To run the deployment runner, you need to provide a DLL that contains the deploy
 The deployment runner is a console application and will stream status messages back to the console as steps of the deployment task are executed.  This output can be either text or JSON.
 
 ## Command Line Reference
-sriracha.run.exe --taskBinary <AssemblyPath> --taskName <TaskName> --configFile <ConfgFilePath> --pause <true/false> --outputFormat <text/json>
+sriracha.run.exe --taskBinary <<AssemblyPath>> --taskName <TaskName> --configFile <ConfgFilePath> --pause <true/false> --outputFormat <text/json>
 
 
