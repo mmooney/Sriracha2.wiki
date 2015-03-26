@@ -52,4 +52,4 @@ Example:
     }
 
 ## Available Deployment Tasks
-- [Azure - Deploy Cloud Service](https://github.com/mmooney/Sriracha2/wiki/Deploy-Cloud-Service-Task)
+- [Azure - Deploy Cloud Service](https://github.com/mmooney/Sriracha2/wiki/Azure---Deploy-Cloud-Service-Task)
