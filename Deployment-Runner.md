@@ -51,3 +51,5 @@ Example:
     	"Detail" : null
     }
 
+## Available Deployment Tasks
+- [Azure - Deploy Cloud Service](https://github.com/mmooney/Sriracha2/wiki/Deploy-Cloud-Service-Task)
