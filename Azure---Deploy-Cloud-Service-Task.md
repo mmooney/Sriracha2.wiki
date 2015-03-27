@@ -10,3 +10,6 @@ The Deploy Cloud Service Task allows you to deploy, and create if necessary, an 
 You can pull the deployment runner and task assembly into our solution with this NuGet package: http://www.nuget.org/packages/Sriracha.DeployTask.Azure/
 
 ## Configuration File Format
+| Field Name | Parent | Description |
+|-----|-----|-----|
+| AzureSubscriptionIdentifier | Root | Identifies Azure Subscription.  [See here for how to get this value](http://mooneyblog.mmdbsolutions.com/index.php/2014/04/17/windows-azure-5-deploying-via-c-using-mmdb-azure-management/#Authentication) |
