@@ -23,3 +23,26 @@ You can pull the deployment runner and task assembly into our solution with this
 | InstanceCount | CloudServiceRole | [Optional] The number of instances to initialize.  This value will be written into the Azure package configuration file (*.cscfg) during the deployment.  If not provided, the existing value from the Azure package configuration file will be used. | 
 | ConfigurationSettingValues | CloudServiceRoles | [Optional] Hash object defining <Setting> values to be overridden in the Azure package configuration file (*.cscfg).  If no Setting element exists for a given name, it will be created. | 
 | CertificateThumbprints | CloudServiceRoles | [Optional] Hash object defining <Certificate> thumbprint values to be overridden in the Azure package configuration file (*.cscfg).  If no Certificate element exists for a given name, it will be created.  | 
+
+Example:
+
+	{
+		"AzureSubscriptionIdentifier":"REPLACE_ME",
+		"AzureManagementCertificate" : "REPLACE_ME",
+		"ServiceName" : "REPLACE_ME",
+		"StorageAccountName" : "REPLACE_ME",
+		"AzurePackagePath": "REPLACE_ME",
+		"AzureConfigPath": "REPLACE_ME",
+		"RoleList": {
+			"MyRoleName": {
+				"InstanceCount": 1,
+				"ConfigurationSettingValues": {
+					"ConnectionString": "Data Source=MY_SERVER;Initial Catalog=MY_DATABASE;User ID=MY_USER; Password=MY_PASSWORD;",
+					"AzureStorageConnectionString": "DefaultEndpointsProtocol=https;AccountName=REPLACE_ME;AccountKey=REPLACE_ME"
+				},
+				"CertificateThumbprints": {
+					"MyCertificate": "REPLACE_ME"
+				}			
+			}
+		}
+	}
