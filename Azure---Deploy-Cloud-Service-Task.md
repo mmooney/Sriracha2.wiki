@@ -12,4 +12,9 @@ You can pull the deployment runner and task assembly into our solution with this
 ## Configuration File Format
 | Field Name | Parent | Description |
 |-----|-----|-----|
-| AzureSubscriptionIdentifier | Root | Identifies Azure Subscription.  [See here for how to get this value](http://mooneyblog.mmdbsolutions.com/index.php/2014/04/17/windows-azure-5-deploying-via-c-using-mmdb-azure-management/#Authentication) |
+| AzureSubscriptionIdentifier | Root | [Required] Identifies Azure Subscription.  [See here for how to get this value](http://mooneyblog.mmdbsolutions.com/index.php/2014/04/17/windows-azure-5-deploying-via-c-using-mmdb-azure-management/#Authentication) |
+| AzureManagementCertificate | Root | [Required] Management Certificate to allow publishing to Azure subscription. [See here for how to get this value](http://mooneyblog.mmdbsolutions.com/index.php/2014/04/17/windows-azure-5-deploying-via-c-using-mmdb-azure-management/#Authentication) | 
+| Service Name | Root | [Required] Name of your service in Azure.  If this service does not yet exist, it will be created.  When we’re done, the cloud service will have the url http://[servicename].cloudapp.net/.  Note: as you would guess with the URL, this service name must be unique, not just within your account, but also throughout all of Azure cloud services, so be creative. | 
+| StorageAccountName | Root | [Required] An Azure storage account that is needed to to hold the Azure package binary during the deployment.  If this account doesn’t exist, it will be created.  Note: the storage account name must be between 3 and 24 characters, and can only contain lower case letters and numbers. | 
+| AzurePackagePath | Root | [Required] The location of your Azure Cloud Service package (*.cspkg).  This can be created by right-clicking your Cloud Service in Visual Studio and selecting Publish | 
+| AzureConfigPath | Root | [Required] The location of the Azure configuration file (*.cscfg) to deploy with your project, also created when you package your Azure Cloud Service.  By default it will use the values from this file, but those values can be overridden during deployment using the parameters below
